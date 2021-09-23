@@ -5,9 +5,9 @@ Here's a table that maps the [msgpack specification](https://github.com/msgpack/
 |MessagePack Value |JavaScript Value|
 |-|-|
 |positive fixint|number|
-|fixmap|js object|
-|fixarray|js array|
-|fixstr|js string|
+|fixmap|object|
+|fixarray|array|
+|fixstr|string|
 |nil|null|
 |false|false|
 |true|true|
